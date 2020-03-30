@@ -7,7 +7,9 @@
 1. Login into Slack with administrator account
 1. Select "Your Apps" in the top right
 1. Select "Create New App"
-  
+1. Enter `AskJeevesSecBot` into "App Name"
+1. Select `<YOUR SLACK workspace>`
+1. Select "Create app"
 
 # Create Google Maps API key
 
@@ -21,13 +23,10 @@
 1. `cd AskJeevesSecBot/AskJeeves`
 1. `cp config/config.yaml.example cp config/config.yaml`
 1. `vim cp config/config.yaml` and set:
-  i. Under `Slack` set `token` to the Slack token from above
-  ii. Under `MySQL` set `username`, `password`, and `expire`
+  1. Under `Slack` set `token` to the Slack token from above
+  1. Under `MySQL` set `username`, `password`, and `expire`
 
-1. A numbered list
-  1. A nested numbered list
-  2. Which is numbered
-2. Which is numbered
+
 
 ## Spin up stack
 1. `docker-compose up -d`
