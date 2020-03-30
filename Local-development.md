@@ -18,4 +18,8 @@
 1. `cd AskJeevesSecBot/AskJeeves`
 1. `go build -o AskJeevesSecBot main.go`
 
+## Test stack
+1. `docker run -it --net askjeevessecbot_logging-backend ubuntu:18.04 bash`
+1. `logger -n 10.150.100.210 -P 1514 --rfc3164 -t 'openvpn' "128.101.101.101:56555 [testuser] Peer Connection Initiated with [AF_INET]128.101.101.101:56555"`
+
 
