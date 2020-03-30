@@ -22,7 +22,7 @@
 1. `cp config/config.yaml.example cp config/config.yaml`
 1. `vim cp config/config.yaml` and set:
   i. Under `Slack` set `token` to the Slack token from above
-  i. Under `MySQL` set `username`, `password`, and `expire`
+  ii. Under `MySQL` set `username`, `password`, and `expire`
 
 ## Spin up stack
 1. `docker-compose up -d`
