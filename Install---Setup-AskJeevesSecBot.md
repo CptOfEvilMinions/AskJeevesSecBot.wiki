@@ -7,7 +7,7 @@
 
 # Create Google Maps API key
 
-# Configure AskJeeves
+# Configure and spin-up AskJeeves
 ## Docker setup
 1. `cd AskJeevesSecBot/`
 1. `vim docker-compose.yml`
@@ -20,5 +20,15 @@
   1. Under `Slack` set `token` to the Slack token from above
   1. Under `MySQL` set `username`, `password`, and `expire`
 
-# Configure ButlingButler
+## Spin up stack
+1. `docker-compose up -d`
+
+# Configure and setup ButlingButler
+## Docker setup
 1.
+
+## ButlingButler config
+1.
+
+## Spin up stack
+1. `docker-compose up -d`
