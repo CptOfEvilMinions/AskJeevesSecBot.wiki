@@ -4,6 +4,10 @@
 1. Place GeoLite2-City.mmdb in `AskJeevesSecBot/AskJeeves/data/GeoLite2-City.mmdb`
 
 # Create Slack app
+1. Login into Slack with administrator account
+1. Select "Your Apps" in the top right
+1. Select "Create New App"
+  
 
 # Create Google Maps API key
 
@@ -17,8 +21,8 @@
 1. `cd AskJeevesSecBot/AskJeeves`
 1. `cp config/config.yaml.example cp config/config.yaml`
 1. `vim cp config/config.yaml` and set:
-  1. Under `Slack` set `token` to the Slack token from above
-  1. Under `MySQL` set `username`, `password`, and `expire`
+  * Under `Slack` set `token` to the Slack token from above
+  * Under `MySQL` set `username`, `password`, and `expire`
 
 ## Spin up stack
 1. `docker-compose up -d`
