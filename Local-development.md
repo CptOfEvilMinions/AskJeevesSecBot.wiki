@@ -3,6 +3,7 @@
 1. `go mod init github.com/CptOfEvilMinions/AskJeevesSecBot`
 
 ## Spin up Docker stack
+1. `cd AskJeevesSecBot`
 1. `docker-compose -f docker-compose-dev.yml up`
 
 ## Build project
