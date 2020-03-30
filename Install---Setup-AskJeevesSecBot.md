@@ -21,8 +21,8 @@
 1. `cd AskJeevesSecBot/AskJeeves`
 1. `cp config/config.yaml.example cp config/config.yaml`
 1. `vim cp config/config.yaml` and set:
-  * Under `Slack` set `token` to the Slack token from above
-  * Under `MySQL` set `username`, `password`, and `expire`
+  i. Under `Slack` set `token` to the Slack token from above
+  i. Under `MySQL` set `username`, `password`, and `expire`
 
 ## Spin up stack
 1. `docker-compose up -d`
