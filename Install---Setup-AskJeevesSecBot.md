@@ -24,6 +24,11 @@
   i. Under `Slack` set `token` to the Slack token from above
   ii. Under `MySQL` set `username`, `password`, and `expire`
 
+1. A numbered list
+  1. A nested numbered list
+  2. Which is numbered
+2. Which is numbered
+
 ## Spin up stack
 1. `docker-compose up -d`
 
