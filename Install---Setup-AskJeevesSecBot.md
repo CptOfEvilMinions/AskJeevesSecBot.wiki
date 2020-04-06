@@ -59,6 +59,12 @@
 1. Copy API key
 1. `sed -i s'/api_key: "abc123"/api_key: "<THEHIVE API KEY>"/g' AskJeeves/config/config.yaml`
 
+## Set MySQL password for AskJeeves
+1.
+
+## Set MySQL password for ButlingButler 
+1. 
+
 # Configure and spin-up AskJeeves
 ## Docker setup
 1. `cd AskJeevesSecBot/`
