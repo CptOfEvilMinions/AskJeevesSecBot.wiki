@@ -2,7 +2,7 @@
 1. `git clone https://github.com/CptOfEvilMinions/AskJeevesSecBot`
 1. `cd AskJeevesSecBot`
 1. `mv AskJeeves/config/config.yaml.example AskJeeves/config/config.yaml`
-1. `mv ButlingButler/config/config.py.example ButlingButler/config/config.py
+1. `mv ButlingButler/config/config.py.example ButlingButler/config/config.py`
 
 # Create MaxMind license key for GeoIP database
 1. Go to [GeoIP](https://www.maxmind.com/en/geoip-demo) and login
