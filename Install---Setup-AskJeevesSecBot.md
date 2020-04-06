@@ -1,7 +1,19 @@
-# Download GeoIP database
+# Init config files
+1. `git clone https://github.com/CptOfEvilMinions/AskJeevesSecBot`
+1. `cd AskJeevesSecBot`
+1. `mv AskJeeves/config/config.yaml.example AskJeeves/config/config.yaml`
+1. `mv ButlingButler/config/config.py.example ButlingButler/config/config.py
+
+# Create MaxMind license key for GeoIP database
 1. Go to [GeoIP](https://www.maxmind.com/en/geoip-demo) and login
-1. Download GeoLite2-City
-1. Place GeoLite2-City.mmdb in `AskJeevesSecBot/AskJeeves/data/GeoLite2-City.mmdb`
+1. Select "My License Key" on the left under "Services"
+1. Select "Generate new license key"
+1. Enter `AskJeevesSecBot` into "License key description"
+1. Select "No" for if this will be used GeoIP update
+1. Select "Confirm"
+1. Copy "License key"
+1. `sed -i 's/license_key: "abc123"/license_key: "<LICENSE KEY>"/g' AskJeeves/config/config.yaml`
+
 
 # Create Slack app
 1. Login into Slack with administrator account
