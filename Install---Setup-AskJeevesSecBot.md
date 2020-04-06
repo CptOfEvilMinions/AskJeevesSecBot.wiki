@@ -15,15 +15,37 @@
 1. `sed -i 's/license_key: "abc123"/license_key: "<LICENSE KEY>"/g' AskJeeves/config/config.yaml`
 
 
-# Create Slack app
+# Create and configure Slack app
+## Create app
 1. Login into Slack with administrator account
 1. Select "Your Apps" in the top right
 1. Select "Create New App"
 1. Enter `AskJeevesSecBot` into "App Name"
 1. Select `<YOUR SLACK workspace>`
 1. Select "Create app"
+1. <ENTER IMAGE>
+
+## Add permissions
+1. Select "Permissions" under "Add features and functionality"
+1. Add the following permissions to "Scopes"
+* `chat:write`
+* `im:read`
+* `im:write`
+1. <INSERT image>
+1. Scroll up to the top and select "Install app to Workspace"
+1. Select "Allow"
+1. Copy "Bot User OAuth Access Token"
+1. `sed -i s'/token: "abc123"/token: "<SLACK TOKEN>"/g' AskJeeves/config/config.yaml`
+
+## Set Redirect URL
+1. Select "Add New Redirect URL"
+1. Enter URL for Heroku app
+1. Select "Save URLs"
+1. <ENTER IMAGE>
 
 # Create Google Maps API key
+1. Login into Google account as an administrator
+
 
 # Configure and spin-up AskJeeves
 ## Docker setup
