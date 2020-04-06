@@ -46,6 +46,18 @@
 # Create Google Maps API key
 1. Login into Google account as an administrator
 
+# Create theHive token
+1. Login into theHive as an administrator
+1. Select "Organisation" in the top right
+1. Select "+ Create new user"
+1. Enter `askjeevessecbox@<domain>` into "login"
+1. Enter `<NAME>` into "Full name"
+1. Select `analyst` for "profile"
+1. Select "Save user"
+1. <ENTER IMAGE>
+1. Select "Reveal" under "API key"
+1. Copy API key
+1. `sed -i s'/api_key: "abc123"/api_key: "<THEHIVE API KEY>"/g' AskJeeves/config/config.yaml`
 
 # Configure and spin-up AskJeeves
 ## Docker setup
