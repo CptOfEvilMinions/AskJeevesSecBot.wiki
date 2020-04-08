@@ -65,6 +65,22 @@
 ## Set MySQL password for ButlingButler 
 1. 
 
+# Create Heroku app
+## Create app
+1. Login into Heroku
+1. Select "Create new app"
+1. Enter `butlingbutler` for "App name"
+1. Select "<REGION>"
+1. Select "Create app"
+1. <ENTER IMAGE>
+1. 
+
+## Connect to Heroku on macOS
+1. `brew tap heroku/brew && brew install heroku`
+1. `heroku login`
+1. `heroku container:login`
+
+
 # Configure and spin-up AskJeeves
 ## Docker setup
 1. `cd AskJeevesSecBot/`
